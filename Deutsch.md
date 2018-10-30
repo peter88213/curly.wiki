@@ -1,0 +1,1 @@
+# OOTyW (OpenOffice Typographiewerkzeuge für yWriter-Benutzer)
