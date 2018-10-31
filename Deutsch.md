@@ -10,9 +10,9 @@
 
 ### Download
 Suchen Sie das neueste Release auf der [Download-Seite](https://github.com/peter88213/OOTyW/releases).
-`OOTyW-x.x.x.oxt` Extension für OpenOffice.org 3.x
-`OOTyW-A-x.x.x.oxt` Extension für Apache OpenOffice 4.x
-`yWriter.ott`: Dokumentvorlage.
+* `OOTyW-x.x.x.oxt` Extension für OpenOffice.org 3.x
+* `OOTyW-A-x.x.x.oxt` Extension für Apache OpenOffice 4.x
+* `yWriter.ott`: Dokumentvorlage.
 
 ### Installation
 * Doppelklicken Sie das Dateisymbol der OXT-Datei. Das startet den OpenOffice Extension-Manager.
