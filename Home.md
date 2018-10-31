@@ -2,11 +2,11 @@
 
 ## Features
 
-* _Smart quote_ macros using "german style" chevrons or "english style" quotation marks.
-* _Search and replace_ macros for apostrophes and En-Dashes.
+* _Smart quote_ macros converting primes into "german style" or "US style" quotation marks.
+* _Search and replace_ macros for ellipses, apostrophes and En-Dashes.
 * Revert to keyboard characters.
 * Template for OpenOffice as yWriter _external RTF editor_.
-* Show direct speech. 
+* Show direct speech by de-emphasizing text not embraced in quotation marks. 
 
 ## User guide
 
@@ -23,6 +23,6 @@ Look for the newest release on the [Download](https://github.com/peter88213/OOTy
 * Non-US users may close `Direct speech en-US`.
 * Place remaining toolbars at the toolbar area.
 
-### Usage
+### Use
 Open the _Add-on_ menu. There you will find _OOTyW_ submenus, one for each supported language.
 
