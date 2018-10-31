@@ -14,7 +14,7 @@ The OOTyW Software comes as a self-extracting zipfile.
 
 4. Restart OpenOffice. You will see three undocked toolbars in small windows. 
 
-5. Non-german users may close `Wörtliche Rede de-DE?`. Non-US users may close `Direct speech en-US`.
+5. Non-german users may close `Wörtliche Rede de-DE`. Non-US users may close `Direct speech en-US`.
 
 6. Dock remaining toolbars to the toolbar area.
 
