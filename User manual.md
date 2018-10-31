@@ -26,6 +26,8 @@ The OOTyW Software comes as a self-extracting zipfile.
 * Open the `Tools - Add-ons` menu. There you will find _OOTyW_ submenus, one for each supported language.
 * You will find frequently used commands in the button toolbars.
 
+![Screenshot: Docked Toolbars](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Toolbar.png)
+
 
 ## How to uninstall
 

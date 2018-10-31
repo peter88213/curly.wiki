@@ -22,8 +22,12 @@ Die OOTyW Software kommt als ZIP-Archiv.
 
 ## OOTyW benutzen
 * Öffnen Sie das `Extra - Add-ons` Menu. Dort finden Siefür jede unterstützte Sprache ein  _OOTyW_ Untermenu.
+
+![Screenshot: Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
+
 * Häufig benötigte Befehle finden Sie in den Symbolleisten.
 
+![Screenshot: Angedockte Symbolleisten](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Toolbar.png)
 
 ## OOTyW deinstallieren
 

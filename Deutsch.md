@@ -3,10 +3,18 @@
 ## Merkmale
 
 * _Smart quote_-Makros konvertieren Prime (Minuten/Sekundenzeichen) der Schreibmaschinentastatur in deutsche oder amerikanische Anführungszeichen.
+
+![Screenshot: Umwandlungsergebnis in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/QM-result-de.png)
+
 * _Suchen und ersetzen_-Makros für Ellipsen (Auslassungspunkte), Apostrophe und Gedankenstriche.
 * Die Rückkehr zum Schreibmaschinenstil ist möglich.
 * Wörtliche Rede zeigen, indem alles ausgegraut wird, was nicht in Anführungszeichen gesetzt ist. 
+
+![Screenshot: Wörtliche Rede in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DirectSpeech-de.png)
+
 * Eine Dokumentenvorlage für die Benutzung als _yWriter external RTF editor_.
+
+![Screenshot: Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
 
 
 ## Systemanforderungen
