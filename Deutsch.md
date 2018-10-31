@@ -1,7 +1,7 @@
 # OOTyW (OpenOffice Typographiewerkzeuge für yWriter-Benutzer)
 
-* _Smart quote_ Makros konvertieren Prime (Minuten/Sekundenzeichen) der Schreibmaschinentastatur in deutsche oder amerikanische Anführungszeichen.
-* _Suchen und ersetzen_ makros für Ellipsen (Auslassungspunkte), Apostrophe und Gedankenstriche.
+* _Smart quote_-Makros konvertieren Prime (Minuten/Sekundenzeichen) der Schreibmaschinentastatur in deutsche oder amerikanische Anführungszeichen.
+* _Suchen und ersetzen_-Makros für Ellipsen (Auslassungspunkte), Apostrophe und Gedankenstriche.
 * Die Rückkehr zum Schreibmaschinenstil ist möglich.
 * Wörtliche Rede zeigen, indem alles ausgegraut wird, was nicht in Anführungszeichen gesetzt ist. 
 * Eine Dokumentenvorlage für die Benutzung als _yWriter external RTF editor_.
