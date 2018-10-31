@@ -12,9 +12,9 @@
 
 ### Download
 Look for the newest release on the [Download](https://github.com/peter88213/OOTyW/releases) page.
-`OOTyW-x.x.x.oxt` for OpenOffice.org 3.x
-`OOTyW-A-x.x.x.oxt` for Apache OpenOffice 4.x
-`yWriter.ott`: document template.
+* `OOTyW-x.x.x.oxt` for OpenOffice.org 3.x
+* `OOTyW-A-x.x.x.oxt` for Apache OpenOffice 4.x
+* `yWriter.ott`: document template.
 
 ### Install
 * Double clicking OXT file icon will start OpenOffice Extension manager.
