@@ -10,11 +10,9 @@ The OOTyW Software comes as a self-extracting zipfile.
 
 2. Unzip `OOTyW_en_<version number>.zip` within your user profile.
 
-3. Move into the `OOTyW_en_<version number>` folder and run `Install.bat` (double click). 
+3. Move into the `OOTyW_en_<version number>` folder and run `Install.bat` (double click). This will copy the template file to the right place and install the Office extension.
 
-This will copy the template file to the right place and install the Office extension.
-
-4.Re-start OpenOffice. You will see three undocked toolbars in small windows. 
+4. Restart OpenOffice. You will see three undocked toolbars in small windows. 
 
 5. Non-german users may close `Wörtliche Rede de-DE?`. Non-US users may close `Direct speech en-US`.
 
