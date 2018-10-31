@@ -1,0 +1,33 @@
+## Download
+[Download-Seite](https://github.com/peter88213/OOTyW/releases).
+
+Die OOTyW Software kommt als ZIP-Archiv.
+
+
+## OOTyW installieren
+1. Beenden Sie OpenOffice vor der Installation.
+
+2. Entpacken Sie das Archiv `yW2OO_de_<Versionsnummer>.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
+
+3. Öffnen Sie den Ordner `yW2OO_de_<Versionsnummer>` und führen Sie `Install.bat` aus (Doppelklick). Dadurch wird die Dokumentenvorlage an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
+
+4.  Starten Sie OpenOffice erneut. Nun sehen Sie drei kleine Fenster mit nicht angedockten Symbolleisten. 
+
+5. Schließen Sie `Direct speech en-US`.
+
+6. Docken Sie die anderen Symbolleisten im Symbolleistenbereich an.
+
+7. Öffnen Sie `yWriter.ott` (Menu `Datei - Dokumentvorlage - Bearbeiten...`) und editieren Sie die _Standard_ Absatzvorlage. Stellen sie Schrift und Zeilenabstände wie in yWriter ein. 
+
+
+## OOTyW benutzen
+* Öffnen Sie das `Extra - Add-ons` Menu. Dort finden Siefür jede unterstützte Sprache ein  _OOTyW_ Untermenu.
+* Häufig benötigte Befehle finden Sie in den Symbolleisten.
+
+
+## OOTyW deinstallieren
+
+1. Öffnen Sie den Ordner `OOTyW_<Versionsnummer>` und führen Sie `Uninstall.bat` aus (Doppelklick).
+
+2. Sie werden gefragt, ob die Dokumentvorlage gelöscht werden soll. Falls Sie sie behalten wollen, antworten Sie "N".
+

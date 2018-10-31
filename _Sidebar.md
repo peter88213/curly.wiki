@@ -6,9 +6,10 @@
 ## Sitemap
 
 ### [[Homepage (deutsch)|Deutsch]]
-
+* [[Benutzerhandbuch|Benutzerhandbuch]]
 
 ### [[Homepage (english)|Home]]
+* [[User manual|User manual]]
 
 #### For developers
 * [["Smart quote" feature|Smart quote]]

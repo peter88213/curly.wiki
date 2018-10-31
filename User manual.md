@@ -1,0 +1,39 @@
+## Download
+
+The OOTyW Software comes as a self-extracting zipfile. 
+
+[Download page](https://github.com/peter88213/OOTyW/releases)
+
+## How to install
+
+1. Terminate OpenOffice before installation.
+
+2. Unzip `OOTyW_en_<version number>.zip` within your user profile.
+
+3. Move into the `OOTyW_en_<version number>` folder and run `Install.bat` (double click). 
+
+This will copy the template file to the right place and install the Office extension.
+
+4.Re-start OpenOffice. You will see three undocked toolbars in small windows. 
+
+5. Non-german users may close `Wörtliche Rede de-DE?`. Non-US users may close `Direct speech en-US`.
+
+6. Dock remaining toolbars to the toolbar area.
+
+8. Open `yWriter.ott` (Menu `Files - Templates - Edit ...` and edit the _Default_ paragraph style. Set your preferred yWriter default font, line spacing etc. 
+
+
+## How to use
+
+* Open the `Tools - Add-ons` menu. There you will find _OOTyW_ submenus, one for each supported language.
+* You will find frequently used commands in the button toolbars.
+
+
+## How to uninstall
+
+1. Move into the `OOTyW_en_<version number>` folder and run `Uninstall.bat` (double click). 
+
+2. You will be asked if you want to delete the document template. If you want to keep it, answer "N".
+
+
+
