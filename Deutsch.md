@@ -10,7 +10,7 @@ Ich benutze zu diesem Zweck [OpenOffice](https://www.openoffice.org/de) und habe
 
 ![Screenshot: Standard-RTF-Editor unter Windows 10 einstellen](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/win10StandardRTF.png)
 
-Man kann nun jede Szene wahlweise mit dem yWriter-Texteditor oder mit OpenOffice bearbeiten. OpenOffice lässt sich so einstellen, dass es bei der Eingabe korrekte Anführungszeichen verwendet. Damit es dabei nicht zu Verwechslungen mit Apostrophen kommt, tippe ich diese grundsätzlich als Rautenzeichen `#` ein. Da yWriter Gedankenstriche in einfache Trennstriche zurückverwandelt, gebe ich an ihrer Stelle immer zwei Trennstriche ein. 
+Ich kann nun jede Szene wahlweise mit dem yWriter-Texteditor oder mit OpenOffice bearbeiten. OpenOffice lässt sich so einstellen, dass es bei der Eingabe korrekte Anführungszeichen verwendet. Damit es dabei nicht zu Verwechslungen mit Apostrophen kommt, tippe ich diese grundsätzlich als Rautenzeichen `#` ein. Da yWriter Gedankenstriche in einfache Trennstriche zurückverwandelt, gebe ich an ihrer Stelle immer zwei Trennstriche ein. 
 
 Szenen, die mit dem yWriter-Texteditor verfasst wurden, zeigen wörtliche Rede in _Sekundenzeichen (Prime-Zeichen)_ an. 
 
@@ -26,11 +26,15 @@ Das __OOTyW-Paket__ umfasst eine Sammlung von Makro-Befehlen, welche alle nötig
 
 ![Screenshot: Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
 
-Um die korrekte Platzierung von Anführungszeichen zu prüfen, und um generell einen Überblick über die Dialoge im Text zu bekommen, kann man mit OOTyW auch die wörtliche Rede hervorheben. 
+Um ein umfangreiches Dokument nachträglich in Form zu bringen, muss man übrigens nicht jede Szene einzeln mit OpenOffice bearbeiten. Stattdessen bietet yWriter die Möglichkeit, das gesamte Dokument als `.rtf`-Datei zu exportieren (und nach der Bearbeitung wieder zu importieren). 
+
+![Screenshot: Umwandlungsergebnis in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexportProofing.png)
+
+Um die korrekte Platzierung von Anführungszeichen zu prüfen, und um generell einen Überblick über die Dialoge im Text zu bekommen, kann man mit _OOTyW_ auch die wörtliche Rede hervorheben. 
 
 ![Screenshot: Wörtliche Rede in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DirectSpeech-de.png)
 
-Und um die Textdarstellung (Schriftart und -größe, Zeilenabstand) in OpenOffice und yWriter anzugleichen, installiert OOTyW eine Dokumentenvorlage, die angepasst und auf Knopfdruck geladen werden kann. 
+Und um die Textdarstellung (Schriftart und -größe, Zeilenabstand) in OpenOffice und yWriter anzugleichen, installiert _OOTyW_ eine Dokumentenvorlage, die angepasst und auf Knopfdruck geladen werden kann. 
 
 
 
