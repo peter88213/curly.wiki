@@ -22,13 +22,13 @@ Bearbeitet man die Szene dann mit OpenOffice, kann man die Anführungszeichen, A
 
 Die Autokorrektur von OpenOffice ist etwas trickreich und kann unerwünschte Nebenwirkungen haben. Außerdem wirkt _AutoFormat während der Nachbearbeitung_ nicht auf Absätze, denen bereits eine Formatvorlage zugewiesen wurde (wie es z.B. bei Dokumenten, die von [yW2OO](https://github.com/peter88213/yW2OO/wiki/Deutsch) konvertiert wurden, der Fall ist). Vorhandene Gedankenstriche (Halbgeviertstriche) sollten vor der Weiterarbeit mit yWriter durch doppelte Trennstriche ersetzt werden. 
 
-Das __OOTyW-Paket__ umfasst eine Sammlung von Makro-Befehlen, welche alle nötigen _Suchen und Ersetzen_-Vorgänge automatisieren.. 
+Das __OOTyW-Paket__ umfasst eine Sammlung von Makro-Befehlen, welche alle nötigen _Suchen und Ersetzen_-Vorgänge automatisieren. 
 
 ![Screenshot: Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
 
-Um ein umfangreiches Dokument nachträglich in Form zu bringen, muss man übrigens nicht jede Szene einzeln mit OpenOffice bearbeiten. Stattdessen bietet yWriter die Möglichkeit, das gesamte Dokument als `.rtf`-Datei zu exportieren (und nach der Bearbeitung wieder zu importieren). 
+Um ein umfangreiches Dokument nachträglich in Form zu bringen, muss man übrigens nicht jede Szene einzeln mit OpenOffice bearbeiten. Stattdessen bietet yWriter die Möglichkeit, das gesamte Dokument als `.rtf`-Datei zu exportieren und nach der Bearbeitung wieder zu importieren. 
 
-![Screenshot: Umwandlungsergebnis in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexportProofing.png)
+![Screenshot: yWriter "proofing" Export](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexportProofing.png)
 
 Um die korrekte Platzierung von Anführungszeichen zu prüfen, und um generell einen Überblick über die Dialoge im Text zu bekommen, kann man mit _OOTyW_ auch die wörtliche Rede hervorheben. 
 
