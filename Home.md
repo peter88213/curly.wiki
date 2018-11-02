@@ -20,7 +20,7 @@ If you then edit the scene with OpenOffice, you can use the auto- correction fun
 
 ![Screenshot: Conversion result in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/QM-result-en.png)
 
-The auto-correction of OpenOffice is a bit tricky and can have unwanted side effects. Further, AutoFormat will not affect paragraphs that have already been assigned a style (as with documents converted by [yW2OO](https://github.com/peter88213/yW2OO/wiki/), for example) during post-processing . Existing dashes should be replaced by double hyphens before continuing with yWriter.
+The auto-correction of OpenOffice is a bit tricky and can have unwanted side effects. Further, AutoCorrect _while modifying existing text_ will not affect paragraphs that have already been assigned a style (as with documents converted by [yW2OO](https://github.com/peter88213/yW2OO/wiki/), for example). Existing dashes should be replaced by double hyphens before continuing with yWriter.
 
 
 The __OOTyW package__ includes a collection of macro commands that automate all the necessary _find and replace_ operations. 
