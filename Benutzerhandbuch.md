@@ -9,20 +9,20 @@ Die OOTyW Software kommt als ZIP-Archiv.
 
 2. Entpacken Sie das Archiv `yW2OO_de_<Versionsnummer>.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
 
-![Screenshot: Run installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
+![Screenshot: Installation starten](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
 
 3. Öffnen Sie den Ordner `yW2OO_de_<Versionsnummer>` und führen Sie `Install.bat` aus (Doppelklick). Dadurch wird die Dokumentenvorlage an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
 
-![Screenshot: Message window after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Do-Install.png)
+![Screenshot: meldung nach der Installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Do-Install.png)
 
 4.  Starten Sie OpenOffice erneut. Nun sehen Sie drei kleine Fenster mit nicht angedockten Symbolleisten. 
 5. Schließen Sie `Direct speech en-US`.
 
-![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar1-de.png)
+![Screenshot: Nicht angedockte Symbolleisten nach der Installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar1-de.png)
 
 6. Docken Sie die anderen Symbolleisten im Symbolleistenbereich an.
 
-![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar2-de.png)
+![Screenshot: Symbolleisten andocken](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar2-de.png)
 
 7. Öffnen Sie `yWriter.ott` (Menu `Datei - Dokumentvorlage - Bearbeiten...`) und editieren Sie die _Standard_ Absatzvorlage. Stellen sie Schrift und Zeilenabstände wie in yWriter ein. 
 
