@@ -1,7 +1,7 @@
 ## News
 
-2018-10-31
-[v0.2.2](https://github.com/peter88213/OOTyW/releases/tag/v0.2.2) (Feature complete).
+2018-11-02
+[v1.0.0](https://github.com/peter88213/OOTyW/releases/tag/v1.0.0).
 
 ## Sitemap
 

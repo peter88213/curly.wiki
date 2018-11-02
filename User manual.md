@@ -10,6 +10,8 @@ The OOTyW Software comes as a self-extracting zipfile.
 
 2. Unzip `OOTyW_en_<version number>.zip` within your user profile.
 
+![Screenshot: Run installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
+
 3. Move into the `OOTyW_en_<version number>` folder and run `Install.bat` (double click). This will copy the template file to the right place and install the Office extension.
 
 4. Restart OpenOffice. You will see three undocked toolbars in small windows. 
@@ -24,9 +26,12 @@ The OOTyW Software comes as a self-extracting zipfile.
 ## How to use
 
 * Open the `Tools - Add-ons` menu. There you will find _OOTyW_ submenus, one for each supported language.
+
+![Screenshot: OOTyW menu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-en.png)
+
 * You will find frequently used commands in the button toolbars.
 
-![Screenshot: Docked Toolbars](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Toolbar.png)
+![Screenshot: Docked OOTyW Toolbars](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Toolbar.png)
 
 
 ## How to uninstall

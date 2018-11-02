@@ -7,6 +7,9 @@
 ![Screenshot: Conversion result in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/QM-result-en.png)
 
 * _Search and replace_ macros for ellipses, apostrophes and En-Dashes.
+
+![Screenshot: OOTyW menu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-en.png)
+
 * Reverting to typewriter style keyboard characters is possible.
 * Show direct speech by de-emphasizing text not embraced in quotation marks. 
 

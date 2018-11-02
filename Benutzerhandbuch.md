@@ -9,6 +9,8 @@ Die OOTyW Software kommt als ZIP-Archiv.
 
 2. Entpacken Sie das Archiv `yW2OO_de_<Versionsnummer>.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
 
+![Screenshot: Run installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
+
 3. Öffnen Sie den Ordner `yW2OO_de_<Versionsnummer>` und führen Sie `Install.bat` aus (Doppelklick). Dadurch wird die Dokumentenvorlage an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
 
 4.  Starten Sie OpenOffice erneut. Nun sehen Sie drei kleine Fenster mit nicht angedockten Symbolleisten. 
@@ -23,11 +25,11 @@ Die OOTyW Software kommt als ZIP-Archiv.
 ## OOTyW benutzen
 * Öffnen Sie das `Extra - Add-ons` Menu. Dort finden Siefür jede unterstützte Sprache ein  _OOTyW_ Untermenu.
 
-![Screenshot: Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
+![Screenshot: OOTyW Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
 
 * Häufig benötigte Befehle finden Sie in den Symbolleisten.
 
-![Screenshot: Angedockte Symbolleisten](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Toolbar.png)
+![Screenshot: Angedockte OOTyW Symbolleisten](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Toolbar.png)
 
 ## OOTyW deinstallieren
 
