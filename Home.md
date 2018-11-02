@@ -12,7 +12,7 @@ I use [OpenOffice](https://www.openoffice.org/de) for this purpose, having set i
 
 Now I can edit each scene optionally with the yWriter text editor or OpenOffice. OpenOffice can be set to use correct quotes when typing. In order to avoid confusion with apostrophes, I always enter them as a number sign `#`. Since yWriter converts dashes back into simple hyphens, I always enter two hyphens in their place. 
 
-Scenes written using the yWriter text editor display direct speech embraced with prime characters.
+Scenes written using the yWriter text editor display direct speech embraced by prime characters.
 
 ![Screenshot: Text in yWriter](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexample-en.png)
 
