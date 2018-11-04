@@ -21,9 +21,13 @@ The OOTyW Software comes as a self-extracting zipfile.
 ![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar1-en.png)
 
 5. Dock `OOTyW en-US` (AE) or `OOTyW en-GB` (BE)  and close the others.
+
 ![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar2-en.png)
 
 8. Open `yWriter.ott` (Menu `Files - Templates - Edit ...` and edit the _Default_ paragraph style. Set your preferred yWriter default font, line spacing etc. 
+
+![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/EditTemplate-en.png)
+
 
 
 ## How to use

@@ -25,6 +25,8 @@ Die OOTyW Software kommt als ZIP-Archiv.
 
 6. Öffnen Sie `yWriter.ott` (Menu `Datei - Dokumentvorlage - Bearbeiten...`) und editieren Sie die _Standard_ Absatzvorlage. Stellen sie Schrift und Zeilenabstände wie in yWriter ein. 
 
+![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/EditTemplate-de.png)
+
 
 ## OOTyW benutzen
 * Öffnen Sie das `Extra - Add-ons` Menu. Dort finden Siefür jede unterstützte Sprache ein  _OOTyW_ Untermenu.

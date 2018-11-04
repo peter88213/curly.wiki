@@ -6,11 +6,7 @@
 
 ![Screenshot: Externen RTF-Editor für eine Szene aufrufen](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWeditExtRTF.png)
 
-Ich benutze zu diesem Zweck [OpenOffice](https://www.openoffice.org/de) und habe es unter Windows 10 als _Standard-App_ für den Dateityp `RTF` eingestellt.
-
-![Screenshot: Standard-RTF-Editor unter Windows 10 einstellen](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/win10StandardRTF.png)
-
-Ich kann nun jede Szene wahlweise mit dem yWriter-Texteditor oder mit OpenOffice bearbeiten. OpenOffice lässt sich so einstellen, dass es bei der Eingabe korrekte Anführungszeichen verwendet. Damit es dabei nicht zu Verwechslungen mit Apostrophen kommt, tippe ich diese grundsätzlich als Rautenzeichen `#` ein. Da yWriter Gedankenstriche in einfache Trennstriche zurückverwandelt, gebe ich an ihrer Stelle immer zwei Trennstriche ein. 
+Ich benutze zu diesem Zweck [OpenOffice](https://www.openoffice.org/de) und habe es unter Windows 10 als _Standard-App_ für den Dateityp `RTF` eingestellt. Ich kann nun jede Szene wahlweise mit dem yWriter-Texteditor oder mit OpenOffice bearbeiten. OpenOffice lässt sich so einstellen, dass es bei der Eingabe korrekte Anführungszeichen verwendet. Damit es dabei nicht zu Verwechslungen mit Apostrophen kommt, tippe ich diese grundsätzlich als Rautenzeichen `#` ein. Da yWriter Gedankenstriche in einfache Trennstriche zurückverwandelt, gebe ich an ihrer Stelle immer zwei Trennstriche ein. 
 
 Szenen, die mit dem yWriter-Texteditor verfasst wurden, zeigen wörtliche Rede in _Sekundenzeichen (Prime-Zeichen)_ an. 
 
@@ -35,7 +31,6 @@ Um die korrekte Platzierung von Anführungszeichen zu prüfen, und um generell e
 ![Screenshot: Wörtliche Rede in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DirectSpeech-de.png)
 
 Und um die Textdarstellung (Schriftart und -größe, Zeilenabstand) in OpenOffice und yWriter anzugleichen, installiert _OOTyW_ eine Dokumentenvorlage, die angepasst und auf Knopfdruck geladen werden kann. 
-
 
 
 ## Merkmale
