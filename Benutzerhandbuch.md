@@ -16,15 +16,14 @@ Die OOTyW Software kommt als ZIP-Archiv.
 ![Screenshot: meldung nach der Installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Do-Install.png)
 
 4.  Starten Sie OpenOffice erneut. Nun sehen Sie drei kleine Fenster mit nicht angedockten Symbolleisten. 
-5. Schließen Sie `Direct speech en-US`.
 
 ![Screenshot: Nicht angedockte Symbolleisten nach der Installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar1-de.png)
 
-6. Docken Sie die anderen Symbolleisten im Symbolleistenbereich an.
+5. Docken Sie die deutschsprachige Symbolleisten `OOTyW de-DE`im Symbolleistenbereich an und schließen Sie die beiden anderen.
 
 ![Screenshot: Symbolleisten andocken](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar2-de.png)
 
-7. Öffnen Sie `yWriter.ott` (Menu `Datei - Dokumentvorlage - Bearbeiten...`) und editieren Sie die _Standard_ Absatzvorlage. Stellen sie Schrift und Zeilenabstände wie in yWriter ein. 
+6. Öffnen Sie `yWriter.ott` (Menu `Datei - Dokumentvorlage - Bearbeiten...`) und editieren Sie die _Standard_ Absatzvorlage. Stellen sie Schrift und Zeilenabstände wie in yWriter ein. 
 
 
 ## OOTyW benutzen

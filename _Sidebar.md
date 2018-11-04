@@ -1,7 +1,12 @@
 ## News
 
-2018-11-02
-[v1.0.0](https://github.com/peter88213/OOTyW/releases/tag/v1.0.0).
+2018-11-04
+[v1.1.0](https://github.com/peter88213/OOTyW/releases/tag/v1.1.0).
+
+* Re-structurized user menu.
+* Supports AE (en-US) and BE (en-GB).
+* "Convert all" includes conversion of dashes.
+* "en" locales use em-dashes.
 
 ## Sitemap
 

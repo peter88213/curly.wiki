@@ -20,11 +20,7 @@ The OOTyW Software comes as a self-extracting zipfile.
 
 ![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar1-en.png)
 
-5. Non-german users may close `Wörtliche Rede de-DE`. Non-US users may close `Direct speech en-US`.
-![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar3-en.png)
-
-6. Dock remaining toolbars to the toolbar area.
-
+5. Dock `OOTyW en-US` (AE) or `OOTyW en-GB` (BE)  and close the others.
 ![Screenshot: Undocked toolbars after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/DockToolbar2-en.png)
 
 8. Open `yWriter.ott` (Menu `Files - Templates - Edit ...` and edit the _Default_ paragraph style. Set your preferred yWriter default font, line spacing etc. 
