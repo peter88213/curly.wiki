@@ -12,7 +12,7 @@ The OOTyW Software comes as a self-extracting zipfile.
 
 ![Screenshot: Run installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
 
-3. Move into the `OOTyW_en_<version number>` folder and run `Install.bat` (double click). This will copy the template file to the right place and install the Office extension.
+3. Move into the `OOTyW_<version number>` folder and run `Install.bat` (double click). This will copy the template file to the right place and install the Office extension.
 
 ![Screenshot: Message window after installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Do-Install.png)
 
