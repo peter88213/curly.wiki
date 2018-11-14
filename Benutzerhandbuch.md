@@ -11,7 +11,7 @@ Die OOTyW Software kommt als ZIP-Archiv.
 
 ![Screenshot: Installation starten](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
 
-3. Öffnen Sie den Ordner `yW2OO_de_<Versionsnummer>` und führen Sie `Install.bat` aus (Doppelklick). Dadurch wird die Dokumentenvorlage an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
+3. Öffnen Sie den Ordner `OOTyW_<Versionsnummer>` und führen Sie `Install.bat` aus (Doppelklick). Dadurch wird die Dokumentenvorlage an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
 
 ![Screenshot: meldung nach der Installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Do-Install.png)
 
