@@ -7,7 +7,7 @@ Die OOTyW Software kommt als ZIP-Archiv.
 ## OOTyW installieren
 1. Beenden Sie OpenOffice vor der Installation.
 
-2. Entpacken Sie das Archiv `yW2OO_de_<Versionsnummer>.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
+2. Entpacken Sie das Archiv `OOTyW_<Versionsnummer>.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
 
 ![Screenshot: Installation starten](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
 
