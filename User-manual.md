@@ -8,7 +8,7 @@ The OOTyW Software comes as a self-extracting zipfile.
 
 1. Terminate OpenOffice before installation.
 
-2. Unzip `OOTyW_en_<version number>.zip` within your user profile.
+2. Unzip `OOTyW_<version number>.zip` within your user profile.
 
 ![Screenshot: Run installation](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/Select-Install.png)
 
