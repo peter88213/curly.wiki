@@ -19,7 +19,7 @@ _Search_ `'`
 
 _Replace_ `’`
 
-### Guillemets (german style)
+### Chevrons (german style 'inverted' guillemets)
 _Suchen_ `(\"\<)([^\"]*[\.\?!,]?)(\")`
 
 _Ersetzen_ `»$2«`
