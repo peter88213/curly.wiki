@@ -1,4 +1,4 @@
-# "Smart quote" feature
+# "smart quotes" feature
 
 ## Regular expressions for quotation mark conversion in OpenOffice
 

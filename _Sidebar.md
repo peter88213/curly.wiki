@@ -19,4 +19,4 @@
 * [[User manual|User manual]]
 
 #### For developers
-* [["Smart quote" feature|Smart quote]]
+* [["Smart quotes" feature|Smart quote]]
