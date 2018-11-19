@@ -21,8 +21,8 @@ First replacing primes clearly set at a word's beginning by opening quotation ma
 _Search_ `^\"`
 _Replace_ `“`
 
-_Search_ `\<space\>\"`
-_Replace_ `\<space\>“`
+_Search_ `<space>\"`
+_Replace_ `<space>“`
 
 _Search_ `\"`
 _Replace_ `”`
@@ -30,8 +30,8 @@ _Replace_ `”`
 _Search_ `^\'`
 _Replace_ `‘`
 
-_Search_ `\<space\>\'`
-_Replace_ `\<space\>‘`
+_Search_ `<space>\'`
+_Replace_ `<space>‘`
 
 _Search_ `“\'`
 _Replace_ `“‘`
