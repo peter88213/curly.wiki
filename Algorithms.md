@@ -11,7 +11,8 @@ _Search_ `(\'\<)([^\']*[\.\?!,]?)(\')`
 _Replace_ `‘$2’`
 
 __Drawback__
-Quoting works well, but `$2` backreference omits formatting tags (such as bold, italics or character styles) within quotes (see #3).
+
+Quoting works well, but `$2` backreference omits formatting tags (such as bold, italics or character styles) within quotes (see issue #3).
 
 ### Second attempt: regex loop without backreference (the order does matter)
 
@@ -39,6 +40,7 @@ _Search_ `\'`
 _Replace_ `’`
 
 __Drawback__
+
 Single quotation marks may be confused with apostrophes, e.g. "living in the '90s" will cause a false result.
 
 
