@@ -1,5 +1,3 @@
-# Algorithms
-
 ## "Smart quotes" feature
 
 ### First attempt: regex using backreference
