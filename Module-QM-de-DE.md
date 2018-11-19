@@ -2,6 +2,8 @@ Do conversions according to Germany's conventions.
 
 Konvertierungen nach den in Deutschland üblichen Regeln.
 
+Beispiel:
+
 ![Screenshot: Umwandlungsergebnis in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/QM-result-de.png)
 
 ## Subroutinen
