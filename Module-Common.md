@@ -1,9 +1,9 @@
 Language independent part of the OOTyW macro library.
 
-### Subroutines
+## Subroutines
 
 #### Main
-Smart apostrophes and ellipses (call `Apostrophe` and `Ellipsis`).
+Smart apostrophes and ellipses (calling `Apostrophe` and `Ellipsis`).
 
 #### Apostrophe
 Smart apostrophes (replace number signs and non-spaced single primes by apostrophes).

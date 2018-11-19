@@ -11,9 +11,9 @@
 ## [[Homepage (english)|Home]]
 * [[User manual|User manual]]
 
-## Technical part
+## For developers
 ### [[Algorithms explained|Algorithms]]
-### The OOTyW macro library
+### OOTyW macro library overview
 * [[Module Common|Module-Common]]
 * [[Module QM\_de\_DE|Module-QM-de-DE]]
 * [[Module QM\_en\_GB|Module-QM-en-GB]]
