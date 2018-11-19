@@ -11,5 +11,6 @@
 ### [[Homepage (english)|Home]]
 * [[User manual|User manual]]
 
-#### For developers
-* [["Smart quotes" feature|Smart quote]]
+#### Program specifications
+* [[Algorithms explained|Algorithms]]
+* [[Program structure ot the OOtyW extension|Program-structure]]
