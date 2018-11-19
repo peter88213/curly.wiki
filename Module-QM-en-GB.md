@@ -12,7 +12,7 @@ Replace keyboard glyphs by typographical correct glyphs.
 Calling `Common.Em_dash`, `Common.Main`, `SmartQuotes`, `ProtectQM`.
 
 #### SmartQuotes
-Replace primes by AE style quotation marks.
+Replace primes by BE style quotation marks.
 
 Calling `Common.SmartQuotes("“","”","‘","’")`.
 

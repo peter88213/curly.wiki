@@ -18,25 +18,25 @@ Quoting works well, but `$2` backreference omits formatting tags (such as bold, 
 
 First replacing primes clearly set at a word's beginning by opening quotation marks. Afterwards replacing all other primes by closing quotation marks.
 
-_Search_ `^\"`
+_Search_ `^"`
 _Replace_ `“`
 
-_Search_ `<space>\"`
+_Search_ `<space>"`
 _Replace_ `<space>“`
 
-_Search_ `\"`
+_Search_ `"`
 _Replace_ `”`
 
-_Search_ `^\'`
+_Search_ `^'`
 _Replace_ `‘`
 
-_Search_ `<space>\'`
+_Search_ `<space>'`
 _Replace_ `<space>‘`
 
-_Search_ `“\'`
+_Search_ `“'`
 _Replace_ `“‘`
 
-_Search_ `\'`
+_Search_ `'`
 _Replace_ `’`
 
 __Drawback__
@@ -48,10 +48,9 @@ Single quotation marks may be confused with apostrophes, e.g. "living in the '90
 
 ### First run: Replacing single primes embraced by _non space_ characters
 
-_Search_ `([a-zäöüß])\'([a-zäöüß])`
+_Search_ `([:alpha:])'([:alpha:])`
 _Replace_ `$1’$2`
 
-_Note: The set of special characters is restricted to common german text. Another regular expression for \<not a space character\> might do better_  
 
 ### Second run: Replacing number sign as apostrophe substitute
 

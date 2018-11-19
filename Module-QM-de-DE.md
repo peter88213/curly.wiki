@@ -24,9 +24,9 @@ Zurück zum "Schreibmaschinenstil".
 Aufrufe: `Revert.Apostrophe`,`Revert.Ellipsis`,`Revert.En_dash`,`Revert.Prime`,`Revert.UnprotectQM`.
 
 #### ShowDirectSpeech
-Alles außer wörtlicher Rede (gekennzeichnet durch Chevrons) ausgrauen.
+Alles außer wörtlicher Rede ausgrauen.
 
-Aufruf: `Common.ShowDirectSpeech("»[^»]+«")`.
+Aufruf: `Common.ShowDirectSpeech("»[^»]+«|„[^„]+“")`.
 
 #### StandardView
 Den gesamten Text auf die Standardfarbe zurücksetzen.

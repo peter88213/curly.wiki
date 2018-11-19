@@ -3,24 +3,24 @@ Language independent part of the OOTyW macro library.
 ## Subroutines
 
 #### Main
-Smart apostrophes and ellipses 
+Smart apostrophes and ellipses.
 
 Calling `Apostrophe`, `Ellipsis`.
 
 #### Apostrophe
-Smart apostrophes (replace number signs and non-spaced single primes by apostrophes).
+Replace number signs and non-spaced single primes by apostrophes.
 
 #### Ellipsis
-Smart ellipses (replace triple periods by ellipses).
+Replace triple periods by ellipses.
 
 #### En_dash
-Smart en-dashes (replace double hyphens by en-dashes).
+Replace double hyphens by en-dashes.
 
 #### Em_dash
-Smart em-dashes (replace double hyphens by em-dashes).
+Replace double hyphens by em-dashes.
 
 #### ProtectQM(ChOpen,ChClose)
-Put non-breakable spaces at en-dashes and ellipses leading or terminating direct speech.
+Prevent hyphenation around quotation marks: Put non-breakable spaces at en-dashes and ellipses leading or terminating direct speech.
 
 #### UnprotectQM(ChOpen,ChClose)
 Replace non-breakable spaces by simple spaces at en-dashes and ellipses leading or terminating direct speech.

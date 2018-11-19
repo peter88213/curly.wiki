@@ -1,7 +1,6 @@
 # News
-2018-11-18
-[v1.1.3](https://github.com/peter88213/OOTyW/releases/tag/v1.1.3).
-* Bugfix release.
+2018-11-19
+[v1.1.4](https://github.com/peter88213/OOTyW/releases/tag/v1.1.4).
 
 # Sitemap
 
