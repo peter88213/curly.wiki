@@ -36,10 +36,10 @@ And to match the text representation (font face/size, line spacing) in OpenOffic
 
 ## Features
 
-* _smart quotes_ macros converting primes into "german style" or "US style" quotation marks.
-* _Search and replace_ macros for ellipses, apostrophes and En-Dashes.
+* _smart quotes_ macros converting primes into "german style", "AE style" or "BE style" quotation marks.
+* _Search and replace_ macros for ellipses, apostrophes and En- or Em-dashes.
 * Reverting to typewriter style keyboard characters is possible.
-* Show direct speech by de-emphasizing text not embraced in quotation marks. 
+* Show direct speech by de-emphasizing text not embraced by quotation marks. 
 * Template for OpenOffice as yWriter _external RTF editor_.
 
 ## System requirements

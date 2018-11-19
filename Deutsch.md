@@ -35,7 +35,7 @@ Und um die Textdarstellung (Schriftart und -größe, Zeilenabstand) in OpenOffic
 
 ## Merkmale
 
-* _Smart quote_-Makros konvertieren Prime (Minuten/Sekundenzeichen) der Schreibmaschinentastatur in deutsche oder amerikanische Anführungszeichen.
+* _Smart quotes_-Makros konvertieren Prime (Minuten/Sekundenzeichen) der Schreibmaschinentastatur in deutsche, englische oder amerikanische Anführungszeichen.
 * _Suchen und ersetzen_-Makros für Ellipsen (Auslassungspunkte), Apostrophe und Gedankenstriche.
 * Die Rückkehr zum Schreibmaschinenstil ist möglich.
 * Wörtliche Rede zeigen, indem alles ausgegraut wird, was nicht in Anführungszeichen gesetzt ist. 
