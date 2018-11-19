@@ -21,8 +21,8 @@ First replacing primes clearly set at a word's beginning by opening quotation ma
 _Search_ `^\"`
 _Replace_ `“`
 
-_Search_ ` \"`
-_Replace_ ` “`
+_Search_ `\<space\>\"`
+_Replace_ `\<space\>“`
 
 _Search_ `\"`
 _Replace_ `”`
@@ -30,8 +30,8 @@ _Replace_ `”`
 _Search_ `^\'`
 _Replace_ `‘`
 
-_Search_ ` \'`
-_Replace_ ` ‘`
+_Search_ `\<space\>\'`
+_Replace_ `\<space\>‘`
 
 _Search_ `“\'`
 _Replace_ `“‘`
@@ -51,7 +51,7 @@ Single quotation marks may be confused with apostrophes, e.g. "living in the '90
 _Search_ `([a-zäöüß])\'([a-zäöüß])`
 _Replace_ `$1’$2`
 
-_Note: The set of special characters is restricted to common german text. Another regular expression for <not a space character> might do better_  
+_Note: The set of special characters is restricted to common german text. Another regular expression for \<not a space character\> might do better_  
 
 ### Second run: Replacing number sign as apostrophe substitute
 
