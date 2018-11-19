@@ -19,25 +19,25 @@ Quoting works well, but `$2` backreference omits formatting tags (such as bold, 
 
 First replacing primes clearly set at a word's beginning by opening quotation marks. Afterwards replacing all other primes by closing quotation marks.
 
-_Search_ `(^\")`
+_Search_ `^\"`
 _Replace_ `“`
 
-_Search_ `( \")`
+_Search_ ` \"`
 _Replace_ ` “`
 
-_Search_ `(\")`
+_Search_ `\"`
 _Replace_ `”`
 
-_Search_ `(^\')`
+_Search_ `^\'`
 _Replace_ `‘`
 
-_Search_ `( \')`
+_Search_ ` \'`
 _Replace_ ` ‘`
 
-_Search_ `(“\')`
+_Search_ `“\'`
 _Replace_ `“‘`
 
-_Search_ `(\')`
+_Search_ `\'`
 _Replace_ `’`
 
 __Drawback__
