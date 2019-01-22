@@ -1,6 +1,6 @@
 # News
-2018-11-19
-[v1.1.4](https://github.com/peter88213/OOTyW/releases/tag/v1.1.4).
+2019-01-22
+[v1.1.5](https://github.com/peter88213/OOTyW/releases/tag/v1.1.5).
 
 # Sitemap
 
