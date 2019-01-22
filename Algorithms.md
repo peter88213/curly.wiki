@@ -24,7 +24,7 @@ _Replace_ `“`
 _Search_ `<space>"`
 _Replace_ `<space>“`
 
-_Search_ `("`
+_Search_ `\("`
 _Replace_ `(“`
 
 _Search_ `"`
@@ -36,7 +36,7 @@ _Replace_ `‘`
 _Search_ `<space>'`
 _Replace_ `<space>‘`
 
-_Search_ `('`
+_Search_ `\('`
 _Replace_ `(‘`
 
 _Search_ `“'`
