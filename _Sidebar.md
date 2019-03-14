@@ -12,6 +12,7 @@
 
 ## For developers
 ### [[Algorithms explained|Algorithms]]
+### [[How to build the OO extension]]
 ### OOTyW macro library overview
 * [[Module Common|Module-Common]]
 * [[Module QM\_de\_DE|Module-QM-de-DE]]
