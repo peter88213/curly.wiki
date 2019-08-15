@@ -1,4 +1,4 @@
-# OOTyW (OpenOffice typography tools for yWriter users)
+# OOTyW (OpenOffice/LibreOffice typography tools for yWriter users)
 
 ## General
 
@@ -45,7 +45,7 @@ And to match the text representation (font face/size, line spacing) in OpenOffic
 ## System requirements
 
 * __Windows__ (OOTyW is tested on Vista (32 bit) and Win 10 (64 bit))
-* __OpenOffice.org 3.x or Apache OpenOffice 4.x__
+* __OpenOffice.org 3.x or Apache OpenOffice 4.x or LibreOffice 6.x__
 * __Java__ (OpenOffice needs it for macro execution)
 
 

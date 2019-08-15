@@ -1,4 +1,4 @@
-# OOTyW (OpenOffice Typographiewerkzeuge für yWriter-Benutzer)
+# OOTyW (OpenOffice/LibreOffice Typographiewerkzeuge für yWriter-Benutzer)
 
 ## Allgemein
 
@@ -44,7 +44,7 @@ Und um die Textdarstellung (Schriftart und -größe, Zeilenabstand) in OpenOffic
 ## Systemanforderungen
 
 * __Windows__ (OOTyW ist unter Vista (32 Bit) und Win 10 (64 Bit) getestet).
-* __OpenOffice.org 3.x oder Apache OpenOffice 4.x__
+* __OpenOffice.org 3.x oder Apache OpenOffice 4.x oder LibreOffice 6.x__
 * __Java__ (OpenOffice benötigt es, um Makros auszuführen)
 
 
