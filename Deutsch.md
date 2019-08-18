@@ -42,11 +42,9 @@ Ich benutze manchmal zu diesem Zweck [OpenOffice](https://www.openoffice.org/de)
 
 Um die Textdarstellung (Schriftart und -größe, Zeilenabstand) in OpenOffice und yWriter anzugleichen, installiert _OOTyW_ eine Dokumentenvorlage, die angepasst und auf Knopfdruck geladen werden kann. 
 
-Um ein umfangreiches Dokument nachträglich in Form zu bringen, muss man übrigens nicht jede Szene einzeln mit OpenOffice bearbeiten. Stattdessen bietet yWriter die Möglichkeit, das gesamte Dokument als `.rtf`-Datei zu exportieren und nach der Bearbeitung wieder zu importieren. 
+Um ein umfangreiches Dokument nachträglich in Form zu bringen, muss man übrigens nicht jede Szene einzeln mit OpenOffice bearbeiten. Stattdessen bietet yWriter die Möglichkeit, das gesamte Dokument als `.rtf`-Datei zu exportieren und nach der Bearbeitung wieder zu importieren. Hier gelten die gleichen Regeln wie für das Editieren von Szenen mit OpenOffice.
 
 ![Screenshot: yWriter "proofing" Export](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexportProofing.png)
-
-Hier gelten die gleichen Regeln wie für das Editieren von Szenen mit OpenOffice.
 
 ## Merkmale von OOTyW
 
@@ -54,7 +52,7 @@ Hier gelten die gleichen Regeln wie für das Editieren von Szenen mit OpenOffice
 * _Suchen und ersetzen_-Makros für Ellipsen (Auslassungspunkte), Apostrophe und Gedankenstriche.
 * Die Rückkehr zum Schreibmaschinenstil ist möglich.
 * Wörtliche Rede zeigen, indem alles ausgegraut wird, was nicht in Anführungszeichen gesetzt ist. 
-* Eine Dokumentenvorlage für die Benutzung als _yWriter external RTF editor_.
+* Eine Dokumentenvorlage für die Benutzung von OpenOffice/Libreoffice als _yWriter external RTF editor_.
 
 ## Systemanforderungen
 
