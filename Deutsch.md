@@ -50,7 +50,7 @@ Um ein umfangreiches Dokument nachträglich in Form zu bringen, muss man übrige
 
 Hier gelten die gleichen Regeln wie für das Editieren von Szenen mit OpenOffice.
 
-## Merkmale
+## Merkmale von OOTyW
 
 * _Smart quotes_-Makros konvertieren Prime (Minuten/Sekundenzeichen) der Schreibmaschinentastatur in deutsche, englische oder amerikanische Anführungszeichen.
 * _Suchen und ersetzen_-Makros für Ellipsen (Auslassungspunkte), Apostrophe und Gedankenstriche.
