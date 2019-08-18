@@ -22,7 +22,7 @@ In the example shown above, you can see american style quotation marks and a cor
 
 In principle, OpenOffice or LibreOffice can convert the "false" quotes, apostrophes, ellipses, etc., into the typographically correct representation using the AutoCorrect function. However, the auto-correction of OpenOffice is a bit tricky and can have unwanted side effects. Further, AutoCorrect _while modifying existing text_ will not affect paragraphs that have already been assigned a style (as with documents converted by [yW2OO](https://github.com/peter88213/yW2OO/wiki/), for example).
 
-More efficient than the auto-correction function, therefore, is a sequence of appropriate search-and-replace operations which use regular expressions to insert typographically correct characters. The OOTyW package includes a collection of macro commands that automate these search-and-replace operations.
+More effective than the auto-correction function, therefore, is a sequence of appropriate search-and-replace operations which use regular expressions to insert typographically correct characters. The OOTyW package includes a collection of macro commands that automate these search-and-replace operations.
 
 ![Screenshot: OOTyW menu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-en.png)
 
