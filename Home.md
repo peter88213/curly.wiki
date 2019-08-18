@@ -4,13 +4,13 @@
 
 ### What is missing from exported yWriter projects? 
 
-[yWriter](http://www.spacejock.com/yWriter5.html) is a free word processor whose strengths are structuring novels and controlling the progress during the writing process. Simon Haynes, yWriter's programmer insists on not overloading his software with functions, so some features such as "smart quotes" are missing.
+[yWriter](http://www.spacejock.com/yWriter5.html) is a free word processor whose strengths are structuring novels and controlling the progress during the writing process. Simon Haynes, yWriter's programmer, insists on not overloading his software with functions, so some features such as "smart quotes" are missing.
 
 In yWriter, you write the classic "typewriter" way like in other plain text editors.
 
 ![Screenshot: Text in yWriter](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexample-en.png)
 
-(Note: In order to avoid confusion of single quotation marks with apostrophes during the later revision, I always type them as a number sign "#". For dashes I enter two hyphens "-- in their place".)
+(Note: In order to avoid confusion of single quotation marks with apostrophes during the later revision, I always type them as a number sign "#". For dashes I enter two hyphens "--" in their place.)
 
 After having converted an yWriter project into the OpenDocument format with the help of [yW2OO](https://github.com/peter88213/yW2OO/wiki/), you still have to do some reworking to get a typographically appealing layout, like this one:
 
