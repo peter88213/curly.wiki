@@ -22,7 +22,7 @@ Im obigen Beispiel sieht man Chevrons als Anführungszeichen und einen korrekten
 
 Im Prinzip kann OpenOffice oder LibreOffice die Anführungszeichen, Apostrophe, Auslassungspunkte (Ellipsen) usw. mit Hilfe der _Autokorrektur_-Funktion in die typographisch richtige Darstellung überführen. Vorausgesetzt werden die entsprechenden Einstellungen. Die Autokorrektur von OpenOffice ist jedoch etwas trickreich und kann unerwünschte Nebenwirkungen haben. Außerdem wirkt _AutoFormat während der Nachbearbeitung_ nicht auf Absätze, denen bereits eine Formatvorlage zugewiesen wurde (wie es z.B. bei Dokumenten, die von [yW2OO](https://github.com/peter88213/yW2OO/wiki/Deutsch) konvertiert wurden, der Fall ist).
 
-Wirksamer als die Autokorrektur-Funktion ist deshalb eine Folge von geeigneten *Suchen-und-Srsetzen*-Vorgängen, welche mit Hilfe von regulären Ausdrücken die typographisch richtigen Zeichen einsetzen. Das __OOTyW-Paket__ umfasst eine Sammlung von Makro-Befehlen, welche diese _Suchen und Ersetzen_-Vorgänge automatisieren.  
+Wirksamer als die Autokorrektur-Funktion ist deshalb eine Folge von geeigneten *Suchen-und-Ersetzen*-Vorgängen, welche mit Hilfe von regulären Ausdrücken die typographisch richtigen Zeichen einsetzen. Das __OOTyW-Paket__ umfasst eine Sammlung von Makro-Befehlen, welche diese _Suchen und Ersetzen_-Vorgänge automatisieren.  
 
 ![Screenshot: Benutzermenu in OpenOffice Writer](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/UserMenu-de.png)
 
