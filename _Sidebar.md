@@ -1,11 +1,7 @@
 # News
-2019-08-18 [OOTyW v1.2.1](https://github.com/peter88213/OOTyW/releases/tag/v1.2.1).
+2019-08-20 [OOTyW v1.3.0](https://github.com/peter88213/OOTyW/releases/tag/v1.3.0).
 
-Minor bugfix. 
-
-2019-08-16 [OOTyW v1.2.0](https://github.com/peter88213/OOTyW/releases/tag/v1.2.0).
-
-Added LibreOffice 6 support and changed "smart quotes" behaviour in German. 
+Better language support. Changed behaviour of the "en-GB" variant. 
 
 # Sitemap
 
