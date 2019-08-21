@@ -1,4 +1,8 @@
 # News
+2019-08-21 [OOTyW v1.4.0](https://github.com/peter88213/OOTyW/releases/tag/v1.4.0).
+
+Added swiss (de-CH) language support.  
+
 2019-08-20 [OOTyW v1.3.0](https://github.com/peter88213/OOTyW/releases/tag/v1.3.0).
 
 Better language support. Changed behaviour of the "en-GB" variant. 
