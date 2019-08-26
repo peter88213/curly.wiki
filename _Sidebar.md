@@ -1,4 +1,8 @@
 # News
+2019-08-23 [OOTyW v2.0.0](https://github.com/peter88213/OOTyW/releases/tag/v2.0.0).
+
+New modular design. Install OOTyW basis library plus language packs.
+
 2019-08-21 [OOTyW v1.4.0](https://github.com/peter88213/OOTyW/releases/tag/v1.4.0).
 
 Added swiss (de-CH) language support.  
