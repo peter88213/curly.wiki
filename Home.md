@@ -42,6 +42,8 @@ I sometimes use [OpenOffice](https://www.openoffice.org) for this purpose, havin
 
 To match the text representation (font face/size, line spacing) in OpenOffice and yWriter, _OOTyW_ installs a document template that can be customized and loaded at the touch of a button.
 
+![Screenshot: yWriter.ott applied](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/RTFedit-en.png)
+
 Incidentally, you do not have to edit each scene individually with OpenOffice to get an extensive document into shape later. Instead, yWriter provides the ability to export the entire document as a `.rtf` file and import it again after editing. The same rules apply here as for editing scenes with OpenOffice.
 
 ![Screenshot: yWriter "proofing" export](https://raw.githubusercontent.com/peter88213/OOTyW/master/docs/Screenshots/yWexportProofing.png)
