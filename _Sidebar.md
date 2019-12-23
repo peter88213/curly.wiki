@@ -14,10 +14,8 @@
 # Sitemap
 
 ## [[Homepage (deutsch)|Deutsch]]
-* [[Benutzerhandbuch|Benutzerhandbuch]]
 
 ## [[Homepage (english)|Home]]
-* [[User manual|User manual]]
 
 ## For developers
 ### [[Algorithms explained|Algorithms]]
