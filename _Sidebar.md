@@ -1,4 +1,6 @@
 # News
+2019-12-23 [v2.0.1](https://github.com/peter88213/OOTyW/releases/tag/v2.0.1) Format and colorize chapter and scene tags used for yWriter re-import.
+
 2019-10-06 [OOTyW-en-US v2.0.1](https://github.com/peter88213/OOTyW-en-US/releases/tag/v2.0.1) US language pack bugfix.
 
 2019-09-15 [v2.0.0-a](https://github.com/peter88213/OOTyW/releases/tag/v2.0.0-a) Made templates language specific and moved them into the language packs.
