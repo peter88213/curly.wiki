@@ -1,5 +1,5 @@
 # News
-2020-01-26 [v2.0.2](https://github.com/peter88213/OOTyW/releases/tag/v2.0.2) Change color scheme for chapter and scene tags used for yWriter re-import.
+2020-01-26 [v2.0.2](https://github.com/peter88213/OOTyW/releases/tag/v2.0.2) Change color scheme for chapter and scene tags used for yWriter re-import. Add french UI texts to the french language pack.
 
 2019-12-23 [v2.0.1](https://github.com/peter88213/OOTyW/releases/tag/v2.0.1) Format and colorize chapter and scene tags used for yWriter re-import.  **All language packs are updated**.
 
