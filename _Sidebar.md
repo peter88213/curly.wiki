@@ -15,9 +15,7 @@
 
 # Sitemap
 
-## [[Homepage (deutsch)|Deutsch]]
-
-## [[Homepage (english)|Home]]
+## [[Homepage|Home]]
 
 ## For developers
 ### [[Algorithms explained|Algorithms]]
